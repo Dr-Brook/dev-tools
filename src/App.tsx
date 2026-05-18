@@ -11,6 +11,12 @@ import UuidGenerator from './components/tools/UuidGenerator'
 import ColorConverter from './components/tools/ColorConverter'
 import TimestampConverter from './components/tools/TimestampConverter'
 import DiffChecker from './components/tools/DiffChecker'
+import TokenGenerator from './components/tools/TokenGenerator'
+import BcryptTool from './components/tools/BcryptTool'
+import EncryptTool from './components/tools/EncryptTool'
+import HmacGenerator from './components/tools/HmacGenerator'
+import PasswordAnalyzer from './components/tools/PasswordAnalyzer'
+import OtpGenerator from './components/tools/OtpGenerator'
 
 export default function App() {
   return (
@@ -27,6 +33,12 @@ export default function App() {
         <Route path="color" element={<ColorConverter />} />
         <Route path="timestamp" element={<TimestampConverter />} />
         <Route path="diff" element={<DiffChecker />} />
+        <Route path="token" element={<TokenGenerator />} />
+        <Route path="bcrypt" element={<BcryptTool />} />
+        <Route path="encrypt" element={<EncryptTool />} />
+        <Route path="hmac" element={<HmacGenerator />} />
+        <Route path="password" element={<PasswordAnalyzer />} />
+        <Route path="otp" element={<OtpGenerator />} />
       </Route>
     </Routes>
   )

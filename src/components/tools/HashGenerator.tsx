@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import InputPanel from '../shared/InputPanel'
 import CopyButton from '../shared/CopyButton'
-import { sha256, sha512, sha1 } from '../../lib/hash'
+import { sha256, sha512, sha1, sha224, sha384, md5, sha3, ripemd160 } from '../../lib/hash'
 
 export default function HashGenerator() {
   const [input, setInput] = useState('')
@@ -12,10 +12,33 @@ export default function HashGenerator() {
     if (!input) return
     setLoading(true)
     try {
-      const [s1, s256, s512] = await Promise.all([sha1(input), sha256(input), sha512(input)])
-      setHashes({ 'SHA-1': s1, 'SHA-256': s256, 'SHA-512': s512 })
-    } catch {
-      setHashes({ error: 'Failed to generate hash' })
+      const [s1, s224, s256, s384, s512] = await Promise.all([
+        sha1(input),
+        sha224(input),
+        sha256(input),
+        sha384(input),
+        sha512(input),
+      ])
+      const m5 = md5(input)
+      const sha3_256 = sha3(input, 256)
+      const sha3_384 = sha3(input, 384)
+      const sha3_512 = sha3(input, 512)
+      const rip = ripemd160(input)
+
+      setHashes({
+        'MD5': m5,
+        'SHA-1': s1,
+        'SHA-224': s224,
+        'SHA-256': s256,
+        'SHA-384': s384,
+        'SHA-512': s512,
+        'SHA3-256': sha3_256,
+        'SHA3-384': sha3_384,
+        'SHA3-512': sha3_512,
+        'RIPEMD-160': rip,
+      })
+    } catch (e) {
+      setHashes({ error: `Failed to generate hash: ${e instanceof Error ? e.message : String(e)}` })
     } finally {
       setLoading(false)
     }
@@ -40,7 +63,7 @@ export default function HashGenerator() {
       </button>
 
       <div className="rounded-lg border border-amber-500/30 bg-amber-500/10 p-3 text-xs text-amber-400">
-        ⚠️ SHA-1 and MD5 are not cryptographically secure. MD5 is not supported by Web Crypto API. Only SHA-256 and SHA-512 are recommended for security use.
+        ⚠️ MD5, SHA-1, and RIPEMD-160 are not cryptographically secure. Use SHA-256+ for security. All algorithms work on HTTP via pure JS fallbacks.
       </div>
 
       {hashes && !hashes.error && Object.keys(hashes).length > 0 && (

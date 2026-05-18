@@ -1,5 +1,14 @@
 export function uuidV4(): string {
-  return crypto.randomUUID()
+  // crypto.randomUUID() requires secure context (HTTPS or localhost)
+  // Fallback for HTTP contexts like Tailscale IPs
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+    return crypto.randomUUID()
+  }
+  // RFC4122 v4 fallback
+  return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, (c) => {
+    const r = (crypto.getRandomValues(new Uint8Array(1))[0] & 15) >> (c === 'x' ? 0 : 2)
+    return (c === 'x' ? r : (r & 0x3) | 0x8).toString(16)
+  })
 }
 
 export function uuidV7(): string {
