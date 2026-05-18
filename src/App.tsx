@@ -66,6 +66,37 @@ import RsaKeygen from './components/tools/RsaKeygen'
 import Bip39 from './components/tools/Bip39'
 import SriHash from './components/tools/SriHash'
 import HashIdentifier from './components/tools/HashIdentifier'
+// Phase 4A - DevOps/System Tools
+import CrontabGenerator from './components/tools/CrontabGenerator'
+import ChmodCalculator from './components/tools/ChmodCalculator'
+import DockerToCompose from './components/tools/DockerToCompose'
+import GitCheatsheet from './components/tools/GitCheatsheet'
+import RegexCheatsheet from './components/tools/RegexCheatsheet'
+import RandomPort from './components/tools/RandomPort'
+import KeycodeInfo from './components/tools/KeycodeInfo'
+import DeviceInfo from './components/tools/DeviceInfo'
+// Phase 4B - Calculators/Misc Tools
+import MathEvaluator from './components/tools/MathEvaluator'
+import PercentageCalculator from './components/tools/PercentageCalculator'
+import TemperatureConverter from './components/tools/TemperatureConverter'
+import EtaCalculator from './components/tools/EtaCalculator'
+import Chronometer from './components/tools/Chronometer'
+import BenchmarkBuilder from './components/tools/BenchmarkBuilder'
+import LoremIpsum from './components/tools/LoremIpsum'
+import PhoneParser from './components/tools/PhoneParser'
+import IbanValidator from './components/tools/IbanValidator'
+import EmailNormalizer from './components/tools/EmailNormalizer'
+import NumeronymGenerator from './components/tools/NumeronymGenerator'
+import UnicodeNormalize from './components/tools/UnicodeNormalize'
+// Phase 4C - Extra Competitive Edge Tools
+import PunycodeConverter from './components/tools/PunycodeConverter'
+import EmailHeaders from './components/tools/EmailHeaders'
+import JwtBuilder from './components/tools/JwtBuilder'
+import RegexGenerator from './components/tools/RegexGenerator'
+import Base64File from './components/tools/Base64File'
+import GraphQLFormatter from './components/tools/GraphQLFormatter'
+import DnsLookup from './components/tools/DnsLookup'
+import PasswordGenerator from './components/tools/PasswordGenerator'
 
 export default function App() {
   return (
@@ -137,6 +168,37 @@ export default function App() {
         <Route path="bip39" element={<Bip39 />} />
         <Route path="sri-hash" element={<SriHash />} />
         <Route path="hash-identifier" element={<HashIdentifier />} />
+        {/* Phase 4A - DevOps/System Tools */}
+        <Route path="crontab" element={<CrontabGenerator />} />
+        <Route path="chmod" element={<ChmodCalculator />} />
+        <Route path="docker-to-compose" element={<DockerToCompose />} />
+        <Route path="git-cheatsheet" element={<GitCheatsheet />} />
+        <Route path="regex-cheatsheet" element={<RegexCheatsheet />} />
+        <Route path="random-port" element={<RandomPort />} />
+        <Route path="keycode" element={<KeycodeInfo />} />
+        <Route path="device-info" element={<DeviceInfo />} />
+        {/* Phase 4B - Calculators/Misc Tools */}
+        <Route path="math-evaluator" element={<MathEvaluator />} />
+        <Route path="percentage" element={<PercentageCalculator />} />
+        <Route path="temperature" element={<TemperatureConverter />} />
+        <Route path="eta-calculator" element={<EtaCalculator />} />
+        <Route path="chronometer" element={<Chronometer />} />
+        <Route path="benchmark" element={<BenchmarkBuilder />} />
+        <Route path="lorem-ipsum" element={<LoremIpsum />} />
+        <Route path="phone-parser" element={<PhoneParser />} />
+        <Route path="iban-validator" element={<IbanValidator />} />
+        <Route path="email-normalizer" element={<EmailNormalizer />} />
+        <Route path="numeronym" element={<NumeronymGenerator />} />
+        <Route path="unicode-normalize" element={<UnicodeNormalize />} />
+        {/* Phase 4C - Extra Competitive Edge Tools */}
+        <Route path="punycode" element={<PunycodeConverter />} />
+        <Route path="email-headers" element={<EmailHeaders />} />
+        <Route path="jwt-builder" element={<JwtBuilder />} />
+        <Route path="regex-generator" element={<RegexGenerator />} />
+        <Route path="base64-file" element={<Base64File />} />
+        <Route path="graphql-formatter" element={<GraphQLFormatter />} />
+        <Route path="dns-lookup" element={<DnsLookup />} />
+        <Route path="password-generator" element={<PasswordGenerator />} />
       </Route>
     </Routes>
   )

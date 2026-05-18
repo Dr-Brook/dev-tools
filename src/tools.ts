@@ -64,6 +64,37 @@ export const tools = [
   { path: '/bip39', name: 'BIP39', icon: '🧾', description: 'Generate and validate BIP39 mnemonics' },
   { path: '/sri-hash', name: 'SRI Hash', icon: '🔏', description: 'Generate Subresource Integrity hashes' },
   { path: '/hash-identifier', name: 'Hash ID', icon: '🔎', description: 'Identify hash types' },
+  // Phase 4A - DevOps/System Tools
+  { path: '/crontab', name: 'Crontab Generator', icon: '⏰', description: 'Build and validate cron expressions' },
+  { path: '/chmod', name: 'Chmod Calculator', icon: '🔐', description: 'Calculate file permissions' },
+  { path: '/docker-to-compose', name: 'Docker → Compose', icon: '🐳', description: 'Convert docker run to docker-compose.yml' },
+  { path: '/git-cheatsheet', name: 'Git Cheatsheet', icon: '📋', description: 'Quick reference for Git commands' },
+  { path: '/regex-cheatsheet', name: 'Regex Cheatsheet', icon: '📖', description: 'Regex patterns reference with live testing' },
+  { path: '/random-port', name: 'Random Port', icon: '🔌', description: 'Generate random port numbers' },
+  { path: '/keycode', name: 'Keycode Info', icon: '⌨️', description: 'View keyboard event details' },
+  { path: '/device-info', name: 'Device Info', icon: '💻', description: 'Screen, browser, and network details' },
+  // Phase 4B - Calculators/Misc Tools
+  { path: '/math-evaluator', name: 'Math Evaluator', icon: '🧮', description: 'Evaluate mathematical expressions' },
+  { path: '/percentage', name: 'Percentage Calculator', icon: '%', description: 'Percentage calculations' },
+  { path: '/temperature', name: 'Temperature Converter', icon: '🌡️', description: 'Convert between 8 temperature scales' },
+  { path: '/eta-calculator', name: 'ETA Calculator', icon: '⏳', description: 'Estimate completion time from progress' },
+  { path: '/chronometer', name: 'Chronometer', icon: '⏱', description: 'Stopwatch with lap times' },
+  { path: '/benchmark', name: 'Benchmark Builder', icon: '⚡', description: 'Compare JS code performance' },
+  { path: '/lorem-ipsum', name: 'Lorem Ipsum', icon: '📝', description: 'Generate placeholder text' },
+  { path: '/phone-parser', name: 'Phone Parser', icon: '📞', description: 'Parse and format phone numbers' },
+  { path: '/iban-validator', name: 'IBAN Validator', icon: '🏦', description: 'Validate and parse IBAN numbers' },
+  { path: '/email-normalizer', name: 'Email Normalizer', icon: '📧', description: 'Normalize emails and detect duplicates' },
+  { path: '/numeronym', name: 'Numeronym', icon: '🔤', description: 'Generate numeronyms (i18n, k8s, a11y)' },
+  { path: '/unicode-normalize', name: 'Unicode Normalize', icon: '🌐', description: 'Compare all 4 Unicode normalization forms' },
+  // Phase 4C - Extra Competitive Edge Tools
+  { path: '/punycode', name: 'Punycode Converter', icon: '🌍', description: 'Convert internationalized domain names' },
+  { path: '/email-headers', name: 'Email Headers', icon: '📬', description: 'Parse and analyze email headers' },
+  { path: '/jwt-builder', name: 'JWT Builder', icon: '🔨', description: 'Build and decode JWT tokens' },
+  { path: '/regex-generator', name: 'Regex Generator', icon: '🎯', description: 'Generate regex from example strings' },
+  { path: '/base64-file', name: 'Base64 File', icon: '📎', description: 'Convert files to/from Base64' },
+  { path: '/graphql-formatter', name: 'GraphQL Formatter', icon: '◈', description: 'Format and minify GraphQL queries' },
+  { path: '/dns-lookup', name: 'DNS Lookup', icon: '🌐', description: 'Query DNS records via DoH' },
+  { path: '/password-generator', name: 'Password Generator', icon: '🔑', description: 'Generate secure random passwords' },
 ] as const
 
 export type Tool = (typeof tools)[number]
