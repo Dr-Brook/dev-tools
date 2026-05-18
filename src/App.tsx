@@ -97,6 +97,21 @@ import Base64File from './components/tools/Base64File'
 import GraphQLFormatter from './components/tools/GraphQLFormatter'
 import DnsLookup from './components/tools/DnsLookup'
 import PasswordGenerator from './components/tools/PasswordGenerator'
+// Phase 5A
+import UserAgentParser from './components/tools/UserAgentParser'
+import MimeTypes from './components/tools/MimeTypes'
+import SafelinkDecoder from './components/tools/SafelinkDecoder'
+import CameraRecorder from './components/tools/CameraRecorder'
+import HtmlEditor from './components/tools/HtmlEditor'
+import CyberchefOps from './components/tools/CyberchefOps'
+import EmailAuthChecker from './components/tools/EmailAuthChecker'
+import UnicodeSearch from './components/tools/UnicodeSearch'
+import HexViewer from './components/tools/HexViewer'
+import CssUnits from './components/tools/CssUnits'
+// Phase 5B
+import ProtobufDecoder from './components/tools/ProtobufDecoder'
+import CertDecoder from './components/tools/CertDecoder'
+import YamlFormatter from './components/tools/YamlFormatter'
 
 export default function App() {
   return (
@@ -199,6 +214,21 @@ export default function App() {
         <Route path="graphql-formatter" element={<GraphQLFormatter />} />
         <Route path="dns-lookup" element={<DnsLookup />} />
         <Route path="password-generator" element={<PasswordGenerator />} />
+        {/* Phase 5A - Remaining Tools */}
+        <Route path="user-agent-parser" element={<UserAgentParser />} />
+        <Route path="mime-types" element={<MimeTypes />} />
+        <Route path="safelink-decoder" element={<SafelinkDecoder />} />
+        <Route path="camera" element={<CameraRecorder />} />
+        <Route path="html-editor" element={<HtmlEditor />} />
+        <Route path="cyberchef-ops" element={<CyberchefOps />} />
+        <Route path="email-auth-checker" element={<EmailAuthChecker />} />
+        <Route path="unicode-search" element={<UnicodeSearch />} />
+        <Route path="hex-viewer" element={<HexViewer />} />
+        <Route path="css-units" element={<CssUnits />} />
+        {/* Phase 5B - Extra Tools */}
+        <Route path="protobuf-decoder" element={<ProtobufDecoder />} />
+        <Route path="cert-decoder" element={<CertDecoder />} />
+        <Route path="yaml-formatter" element={<YamlFormatter />} />
       </Route>
     </Routes>
   )

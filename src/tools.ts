@@ -95,6 +95,21 @@ export const tools = [
   { path: '/graphql-formatter', name: 'GraphQL Formatter', icon: '◈', description: 'Format and minify GraphQL queries' },
   { path: '/dns-lookup', name: 'DNS Lookup', icon: '🌐', description: 'Query DNS records via DoH' },
   { path: '/password-generator', name: 'Password Generator', icon: '🔑', description: 'Generate secure random passwords' },
+  // Phase 5A - Remaining Tools
+  { path: '/user-agent-parser', name: 'User-Agent Parser', icon: '🖥️', description: 'Parse user agent strings into browser, OS, and device info' },
+  { path: '/mime-types', name: 'MIME Types', icon: '📎', description: 'Look up MIME types by extension or extensions by MIME type' },
+  { path: '/safelink-decoder', name: 'Safelink Decoder', icon: '🔓', description: 'Decode Outlook SafeLink URLs to original destination' },
+  { path: '/camera', name: 'Camera Recorder', icon: '📸', description: 'Take photos or record video from your webcam' },
+  { path: '/html-editor', name: 'HTML WYSIWYG Editor', icon: '✏️', description: 'Rich text editing with source code view' },
+  { path: '/cyberchef-ops', name: 'CyberChef Ops', icon: '🍳', description: 'Chain encode/decode/transform operations' },
+  { path: '/email-auth-checker', name: 'SPF/DKIM/DMARC', icon: '📧', description: 'Check email authentication records via DNS-over-HTTPS' },
+  { path: '/unicode-search', name: 'Unicode Search', icon: '🔤', description: 'Search Unicode characters by name, code, or category' },
+  { path: '/hex-viewer', name: 'Hex Viewer', icon: '🔢', description: 'View files and text as hex dump with ASCII sidebar' },
+  { path: '/css-units', name: 'CSS Units', icon: '📐', description: 'Convert between CSS units (px, rem, em, vw, vh, pt)' },
+  // Phase 5B - Extra Tools
+  { path: '/protobuf-decoder', name: 'Protobuf Decoder', icon: '📦', description: 'Decode raw protobuf wire format from hex bytes' },
+  { path: '/cert-decoder', name: 'Cert Decoder', icon: '🔓', description: 'Parse and decode X.509 PEM certificates' },
+  { path: '/yaml-formatter', name: 'YAML Formatter', icon: '📄', description: 'Format and minify YAML with consistent indentation' },
 ] as const
 
 export type Tool = (typeof tools)[number]
