@@ -41,6 +41,31 @@ import ListConverter from './components/tools/ListConverter'
 import XmlFormatter from './components/tools/XmlFormatter'
 import MarkdownHtml from './components/tools/MarkdownHtml'
 import SqlFormatterTool from './components/tools/SqlFormatterTool'
+// Phase 3A
+import UrlParser from './components/tools/UrlParser'
+import BasicAuthGenerator from './components/tools/BasicAuthGenerator'
+import OgMeta from './components/tools/OgMeta'
+import HttpStatus from './components/tools/HttpStatus'
+import Ipv4Subnet from './components/tools/Ipv4Subnet'
+import Ipv4Converter from './components/tools/Ipv4Converter'
+import Ipv4Range from './components/tools/Ipv4Range'
+import Ipv6Ula from './components/tools/Ipv6Ula'
+import MacLookup from './components/tools/MacLookup'
+import MacGenerator from './components/tools/MacGenerator'
+import CorsBuilder from './components/tools/CorsBuilder'
+import CspAnalyzer from './components/tools/CspAnalyzer'
+// Phase 3B
+import QrCode from './components/tools/QrCode'
+import WifiQr from './components/tools/WifiQr'
+import SvgPlaceholder from './components/tools/SvgPlaceholder'
+import AsciiArt from './components/tools/AsciiArt'
+import EmojiPicker from './components/tools/EmojiPicker'
+import ColorFromImage from './components/tools/ColorFromImage'
+// Phase 3C
+import RsaKeygen from './components/tools/RsaKeygen'
+import Bip39 from './components/tools/Bip39'
+import SriHash from './components/tools/SriHash'
+import HashIdentifier from './components/tools/HashIdentifier'
 
 export default function App() {
   return (
@@ -87,6 +112,31 @@ export default function App() {
         <Route path="xml-formatter" element={<XmlFormatter />} />
         <Route path="markdown-html" element={<MarkdownHtml />} />
         <Route path="sql-formatter" element={<SqlFormatterTool />} />
+        {/* Phase 3A - Network/Web Tools */}
+        <Route path="url-parser" element={<UrlParser />} />
+        <Route path="basic-auth" element={<BasicAuthGenerator />} />
+        <Route path="og-meta" element={<OgMeta />} />
+        <Route path="http-status" element={<HttpStatus />} />
+        <Route path="ipv4-subnet" element={<Ipv4Subnet />} />
+        <Route path="ipv4-converter" element={<Ipv4Converter />} />
+        <Route path="ipv4-range" element={<Ipv4Range />} />
+        <Route path="ipv6-ula" element={<Ipv6Ula />} />
+        <Route path="mac-lookup" element={<MacLookup />} />
+        <Route path="mac-generator" element={<MacGenerator />} />
+        <Route path="cors-builder" element={<CorsBuilder />} />
+        <Route path="csp-analyzer" element={<CspAnalyzer />} />
+        {/* Phase 3B - Visual/QR/Media Tools */}
+        <Route path="qr-code" element={<QrCode />} />
+        <Route path="wifi-qr" element={<WifiQr />} />
+        <Route path="svg-placeholder" element={<SvgPlaceholder />} />
+        <Route path="ascii-art" element={<AsciiArt />} />
+        <Route path="emoji-picker" element={<EmojiPicker />} />
+        <Route path="color-from-image" element={<ColorFromImage />} />
+        {/* Phase 3C - Crypto/Security Advanced */}
+        <Route path="rsa-keygen" element={<RsaKeygen />} />
+        <Route path="bip39" element={<Bip39 />} />
+        <Route path="sri-hash" element={<SriHash />} />
+        <Route path="hash-identifier" element={<HashIdentifier />} />
       </Route>
     </Routes>
   )

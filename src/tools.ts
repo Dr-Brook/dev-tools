@@ -39,6 +39,31 @@ export const tools = [
   { path: '/xml-formatter', name: 'XML Formatter', icon: '📐', description: 'Format and minify XML' },
   { path: '/markdown-html', name: 'Markdown → HTML', icon: '📑', description: 'Convert Markdown to HTML with preview' },
   { path: '/sql-formatter', name: 'SQL Formatter', icon: '🗃️', description: 'Format SQL queries with dialect support' },
+  // Phase 3A - Network/Web Tools
+  { path: '/url-parser', name: 'URL Parser', icon: '🔗', description: 'Parse and reconstruct URLs' },
+  { path: '/basic-auth', name: 'Basic Auth', icon: '🔑', description: 'Generate Basic Auth headers' },
+  { path: '/og-meta', name: 'OG Meta', icon: '🏷️', description: 'Generate Open Graph meta tags' },
+  { path: '/http-status', name: 'HTTP Status', icon: '📡', description: 'HTTP status code reference' },
+  { path: '/ipv4-subnet', name: 'IPv4 Subnet', icon: '🌐', description: 'Calculate IPv4 subnet details' },
+  { path: '/ipv4-converter', name: 'IPv4 Converter', icon: '🔢', description: 'Convert IPv4 to binary, hex, decimal' },
+  { path: '/ipv4-range', name: 'IPv4 Range', icon: '📏', description: 'Expand IP ranges to CIDR notation' },
+  { path: '/ipv6-ula', name: 'IPv6 ULA', icon: '🆔', description: 'Generate RFC 4193 IPv6 local addresses' },
+  { path: '/mac-lookup', name: 'MAC Lookup', icon: '🔍', description: 'Look up MAC address vendor' },
+  { path: '/mac-generator', name: 'MAC Generator', icon: '📶', description: 'Generate random MAC addresses' },
+  { path: '/cors-builder', name: 'CORS Builder', icon: '🛡️', description: 'Build CORS headers' },
+  { path: '/csp-analyzer', name: 'CSP Analyzer', icon: '🔒', description: 'Analyze and build CSP headers' },
+  // Phase 3B - Visual/QR/Media Tools
+  { path: '/qr-code', name: 'QR Code', icon: '📱', description: 'Generate QR codes with customization' },
+  { path: '/wifi-qr', name: 'WiFi QR', icon: '📶', description: 'Generate WiFi QR codes' },
+  { path: '/svg-placeholder', name: 'SVG Placeholder', icon: '🖼️', description: 'Generate SVG placeholder images' },
+  { path: '/ascii-art', name: 'ASCII Art', icon: '✏️', description: 'Generate ASCII art text' },
+  { path: '/emoji-picker', name: 'Emoji Picker', icon: '😊', description: 'Browse and copy emojis' },
+  { path: '/color-from-image', name: 'Color from Image', icon: '🎨', description: 'Pick colors from images' },
+  // Phase 3C - Crypto/Security Advanced
+  { path: '/rsa-keygen', name: 'RSA Keygen', icon: '🔐', description: 'Generate RSA key pairs' },
+  { path: '/bip39', name: 'BIP39', icon: '🧾', description: 'Generate and validate BIP39 mnemonics' },
+  { path: '/sri-hash', name: 'SRI Hash', icon: '🔏', description: 'Generate Subresource Integrity hashes' },
+  { path: '/hash-identifier', name: 'Hash ID', icon: '🔎', description: 'Identify hash types' },
 ] as const
 
 export type Tool = (typeof tools)[number]
