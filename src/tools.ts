@@ -15,6 +15,30 @@ export const tools = [
   { path: '/hmac', name: 'HMAC Generator', icon: '🔏', description: 'Generate HMAC-SHA256, SHA512, SHA1, MD5' },
   { path: '/password', name: 'Password Analyzer', icon: '💪', description: 'Check password strength and crack time' },
   { path: '/otp', name: 'OTP Generator', icon: '📟', description: 'Generate TOTP/HOTP codes and QR' },
+  // Phase 2A - Data Format Conversion
+  { path: '/yaml-json', name: 'YAML ↔ JSON', icon: '📄', description: 'Convert between YAML and JSON' },
+  { path: '/yaml-toml', name: 'YAML ↔ TOML', icon: '⚙️', description: 'Convert between YAML and TOML' },
+  { path: '/json-toml', name: 'JSON ↔ TOML', icon: '🔧', description: 'Convert between JSON and TOML' },
+  { path: '/json-minify', name: 'JSON Minify', icon: '📦', description: 'Minify JSON and show size reduction' },
+  { path: '/json-csv', name: 'JSON → CSV', icon: '📊', description: 'Convert JSON arrays to CSV' },
+  { path: '/json-diff', name: 'JSON Diff', icon: '🔍', description: 'Deep compare two JSON objects' },
+  { path: '/xml-json', name: 'XML ↔ JSON', icon: '🔖', description: 'Convert between XML and JSON' },
+  // Phase 2B - Text/String Utilities
+  { path: '/case-converter', name: 'Case Converter', icon: '🔤', description: 'Convert between camelCase, snake_case, etc.' },
+  { path: '/html-entities', name: 'HTML Entities', icon: '&amp;', description: 'Encode and decode HTML entities' },
+  { path: '/base-converter', name: 'Base Converter', icon: '🔢', description: 'Convert numbers between bases (2, 8, 10, 16, 36, 64)' },
+  { path: '/roman-numeral', name: 'Roman Numerals', icon: '🏛️', description: 'Convert Roman numerals and decimals' },
+  { path: '/text-binary', name: 'Text ↔ Binary', icon: '💻', description: 'Convert text to binary and back' },
+  { path: '/text-unicode', name: 'Text ↔ Unicode', icon: '🌐', description: 'Convert text to Unicode code points' },
+  { path: '/nato', name: 'NATO Alphabet', icon: '📻', description: 'Convert text to NATO phonetic alphabet' },
+  { path: '/slugify', name: 'Slugify', icon: '🔗', description: 'Generate URL-safe slugs from text' },
+  { path: '/obfuscator', name: 'Obfuscator', icon: '🔒', description: 'Redact secrets and sensitive data' },
+  { path: '/text-stats', name: 'Text Stats', icon: '📊', description: 'Word count, characters, reading time' },
+  { path: '/list-converter', name: 'List Converter', icon: '📋', description: 'Sort, filter, transform line lists' },
+  // Phase 2C - Format Tools
+  { path: '/xml-formatter', name: 'XML Formatter', icon: '📐', description: 'Format and minify XML' },
+  { path: '/markdown-html', name: 'Markdown → HTML', icon: '📑', description: 'Convert Markdown to HTML with preview' },
+  { path: '/sql-formatter', name: 'SQL Formatter', icon: '🗃️', description: 'Format SQL queries with dialect support' },
 ] as const
 
 export type Tool = (typeof tools)[number]
